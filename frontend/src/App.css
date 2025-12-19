@@ -1,0 +1,376 @@
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  color: #0f1a1a;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0f4d46, #093035);
+  color: #f4fbf8;
+  padding: 3rem;
+  border-radius: 32px;
+  box-shadow: 0 40px 80px rgba(6, 22, 24, 0.35);
+}
+
+.hero h1 {
+  font-size: clamp(2.3rem, 4vw, 3.3rem);
+  margin: 0.75rem 0 1rem;
+}
+
+.hero .lede {
+  font-size: 1.1rem;
+  max-width: 720px;
+  margin: 0;
+  color: rgba(244, 251, 248, 0.85);
+}
+
+.eyebrow {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin: 0;
+  color: #84f6c9;
+}
+
+.eyebrow.small {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  color: #4e6e6d;
+}
+
+.hero-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.primary-btn,
+.ghost-btn {
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.9rem 1.6rem;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.primary-btn {
+  background: #f6fbf8;
+  color: #0f4d46;
+  box-shadow: 0 12px 24px rgba(10, 50, 50, 0.35);
+}
+
+.primary-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ghost-btn {
+  background: transparent;
+  border-color: rgba(244, 251, 248, 0.6);
+  color: inherit;
+}
+
+.ghost-btn:hover {
+  border-color: #f6fbf8;
+  transform: translateY(-1px);
+}
+
+.ghost-btn.full {
+  width: 100%;
+  justify-content: center;
+  display: inline-flex;
+  text-align: center;
+  margin-top: 1.25rem;
+}
+
+.stat-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.stat-card {
+  background: rgba(5, 19, 20, 0.35);
+  border-radius: 18px;
+  padding: 1rem 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.stat-value {
+  font-size: 1.7rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.stat-label {
+  margin: 0.35rem 0 0;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.section {
+  background: #ffffff;
+  border-radius: 32px;
+  padding: 2.5rem;
+  box-shadow: 0 25px 65px rgba(15, 26, 26, 0.12);
+}
+
+.section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.section-heading h2 {
+  margin: 0.4rem 0;
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+}
+
+.section-heading p {
+  margin: 0;
+  color: #405050;
+  max-width: 560px;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  max-width: 420px;
+}
+
+.pill {
+  border-radius: 999px;
+  border: 1px solid #d9e7e2;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+  color: #0f4d46;
+  background: #f4fbf8;
+}
+
+.elephant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.elephant-card {
+  background: #f9fbfa;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid #e2ede7;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.image-wrapper {
+  position: relative;
+  padding-top: 60%;
+  overflow: hidden;
+}
+
+.image-wrapper img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.status {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+.status.available {
+  background: rgba(37, 190, 120, 0.9);
+  color: #052219;
+}
+
+.status.reserved {
+  background: rgba(255, 174, 66, 0.9);
+  color: #4a2a00;
+}
+
+.card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-heading h3 {
+  margin: 0.25rem 0;
+}
+
+.origin {
+  margin: 0;
+  color: #566362;
+  font-size: 0.95rem;
+}
+
+.description {
+  margin: 1rem 0;
+  color: #374544;
+  font-size: 0.95rem;
+}
+
+.spec-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.spec-list li {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+  color: #5f6f6f;
+}
+
+.spec-list strong {
+  font-size: 0.95rem;
+  color: #122222;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+
+.price-label {
+  margin: 0;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: #6a7a7a;
+}
+
+.price {
+  margin: 0.2rem 0 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f4d46;
+}
+
+.specialty span {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6a7a7a;
+}
+
+.specialty strong {
+  font-size: 0.95rem;
+  color: #132525;
+}
+
+.assurance {
+  background: linear-gradient(130deg, #fbfcfa, #eff9f3);
+}
+
+.assurance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.assurance-card {
+  border: 1px solid #dbe9e0;
+  border-radius: 20px;
+  padding: 1.4rem;
+  background: #ffffff;
+}
+
+.assurance-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.assurance-card p {
+  margin: 0;
+  color: #4a5a59;
+}
+
+.logistics-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.logistics-card {
+  border-radius: 18px;
+  padding: 1.1rem;
+  background: #102121;
+  color: #f4fbf8;
+}
+
+.logistics-value {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.logistics-label {
+  margin: 0.35rem 0 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.cta-panel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.cta-panel h2 {
+  margin: 0.35rem 0;
+}
+
+.cta-panel p {
+  margin: 0;
+  color: #415050;
+}
+
+.cta-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 720px) {
+  .hero,
+  .section {
+    padding: 2rem;
+  }
+
+  .card-footer {
+    flex-direction: column;
+  }
+}
